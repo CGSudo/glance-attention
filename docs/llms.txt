@@ -29,4 +29,4 @@ Glance estimates early free-viewing attention from images. It does not record ey
 - [The squint test for designers: value study vs model](https://cgsudo.github.io/glance-attention/guides/squint-test-for-designers.html): Use the painter’s squint test to inspect visual hierarchy, then compare it with a saliency model. Learn where each helps and where both stop.
 
 ## Publication status
-Base URL: https://cgsudo.github.io/glance-attention/. Verify deployed demo, release availability and model asset terms before publication. Maintained by CGSudo.
+Base URL: https://cgsudo.github.io/glance-attention/. Verify deployed demo, release availability and model asset terms before publication. Maintained by CGSudo ([portfolio](https://cgsudo.pages.dev/lab/glance/)).

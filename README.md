@@ -235,3 +235,5 @@ powershell -NoProfile -File tools/release/upload-models.ps1
 ```
 
 The script expands `models/*.onnx` and runs `gh release upload models-v1` against `CGSudo/glance-attention`. Publish that release before testing network installs. Existing assets require explicit removal before replacement.
+
+Made by [CG Sudo](https://cgsudo.pages.dev/).
